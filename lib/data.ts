@@ -167,18 +167,18 @@ export const cpRatings: CPRating[] = [
     platform: "LeetCode",
     rating: 1832,
     extra: "Top 7.0%",
-    url: "https://leetcode.com/u/2017_kartik",
+    url: "https://leetcode.com/u/kargar_420",
   },
   {
     platform: "CodeChef",
-    rating: 1483,
+    rating: 1498,
     extra: "★★",
     url: "https://www.codechef.com/users/kargar_wal",
   },
   {
     platform: "CodeForces",
-    rating: 1199,
-    extra: "Newbie",
+    rating: 1254,
+    extra: "Pupil",
     url: "https://codeforces.com/profile/-kar_2017",
   },
 ];
